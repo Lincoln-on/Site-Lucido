@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qual o som do bicho?</title>
+    <link rel="stylesheet" href="animal.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+    </div>
+    <div class="titulo">Que som o animal faz? - Maternal 1</div>
+
+    <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png" style="width: 70px; height: auto; margin-top: 2px;"></a>
+</header>
+
+<section class="background-folhas">
+    <div class="escalas-container">
+        <div class="escalas-item">
+            <img src="imagensCIENCIA/cachorroR.webp">
+            <img src="imagens/som.png" alt="" class="som-player" onclick="playSound('somCachorro')">
+            <audio id="somCachorro" src="sounds/Som cachorro.mp3"></audio>
+        </div>
+
+        <div class="escalas-item">
+            <img src="imagensCIENCIA/cavaloR.png">
+            <img src="imagens/som.png" alt="" class="som-player" onclick="playSound('somCavalo')">
+            <audio id="somCavalo" src="sounds/Som cavalo.mp3"></audio>
+        </div>
+
+        <div class="escalas-item">
+            <img src="imagensCIENCIA/elefanteR2.webp">
+            <img src="imagens/som.png" alt="" class="som-player" onclick="playSound('somElefante')">
+            <audio id="somElefante" src="sounds/Som elefante.mp3"></audio>
+        </div>
+
+        <div class="escalas-item">
+            <img src="imagensCIENCIA/ovelha.png">
+            <img src="imagens/som.png" alt="" class="som-player" onclick="playSound('somOvelha')">
+            <audio id="somOvelha" src="sounds/Som ovelha.mp3"></audio>
+        </div>
+
+        <div class="escalas-item">
+            <img src="imagensCIENCIA/leãoR.png">
+            <img src="imagens/som.png" alt="" class="som-player" onclick="playSound('somLeão')">
+            <audio id="somLeão" src="sounds/Som leão.mp3"></audio>
+        </div>
+
+        <div class="escalas-item">
+            <img src="imagensCIENCIA/gatoR.webp">
+            <img src="imagens/som.png" alt="" class="som-player" onclick="playSound('somGato')">
+            <audio id="somGato" src="sounds/Som Gato.mp3"></audio>
+        </div>
+
+        <div class="escalas-item">
+            <img src="imagensCIENCIA/vacaR.webp">
+            <img src="imagens/som.png" alt="" class="som-player" onclick="playSound('somVaca')">
+            <audio id="somVaca" src="sounds/Som vaca.mp3"></audio>
+        </div>
+
+        <div class="escalas-item">
+            <img src="imagensCIENCIA/linhafake-removebg-preview.png">
+            <img src="imagens/som.png" alt="" class="som-player" onclick="playSound('somGalinha')">
+            <audio id="somGalinha" src="sounds/Som galinha.mp3"></audio>
+        </div>
+    </div>
+</section>
+
+<div id="soundWarningModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2>Atenção!</h2>
+        <p>Antes de se divertir com o som dos animais, verifique o volume do seu dispositivo.</p>
+        <button onclick="closeModal()">Ok, entendi!</button>
+    </div>
+</div>
+
+
+
+<footer>
+    <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+ </footer>
+<script src="animal.js"></script>
+</body>
+</html>
+

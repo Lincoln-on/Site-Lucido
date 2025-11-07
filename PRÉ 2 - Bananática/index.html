@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bananática - Pré Escola 2</title>
+    <link rel="stylesheet" href="banana.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+    </div>
+    <div class="titulo">Bananática - Pré Escola 2</div>
+    <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png" style="width: 70px; height: auto; margin-top: 2px;"></a>
+</header>
+
+<section class="caixa">
+    <div class="operacao">
+        <img id="bananaEsquerda" src="imagens/bananas_esquerda.png" class="banana-img">
+        <span>+</span>
+        <img id="bananaDireita" src="imagens/bananas_direita.png" class="banana-img">
+        <span>=</span>
+    </div>
+
+    <div id="opcoesRespostas" class="opcoes">
+        <img src="imagens/opcao1.png" alt="Opção 1" class="opcao">
+        <img src="imagens/opcao2.png" alt="Opção 2" class="opcao">
+        <img src="imagens/opcao3.png" alt="Opção 3" class="opcao">
+    </div>
+</section>
+
+<div id="feedback" class="feedback"></div> <!-- Div para feedback -->
+
+<!-- Modal de Início -->
+<div id="modalInicio" class="modal">
+    <div class="modal-conteudo">
+        <span class="fechar" onclick="fecharModal('modalInicio')">&times;</span>
+        <img src="PRÉ2MAT/rei_banana_certo-removebg-preview.png" alt="Rei Banana" class="imagem-modal"> <!-- Imagem do Rei Banana -->
+        <p>Eu sou o Rei Banana e eu mando aqui, eu dúvido que você consiga derrotar a bananática!</p>
+        <button onclick="fecharModal('modalInicio')">Começar o Jogo</button>
+    </div>
+</div>
+
+
+<!-- Modal de Final -->
+<div id="modalFinal" class="modal">
+    <div class="modal-conteudo">
+        <span class="fechar" onclick="fecharModal('modalFinal')">&times;</span>
+        <img src="PRÉ2MAT/rei_banana_triste-removebg-preview.png" alt="Rei Banana Chorando" class="imagem-modal"> <!-- Imagem do Rei Banana Chorando -->
+        <p>Impossível, você venceu!</p>
+        <p>Okay, a coroa é sua agora.</p>
+        <p>Você se tornou o rei da bananática!</p>
+        <button onclick="fecharModal('modalFinal')">Fechar</button>
+    </div>
+</div>
+
+
+
+<footer>
+    <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+ </footer>
+
+
+<script src="banana.js"></script>
+</body>
+</html>
+
+
+
+

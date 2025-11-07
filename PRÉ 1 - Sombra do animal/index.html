@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Sombras</title>
+    <link rel="stylesheet" href="sombra.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+    </div>
+    <div class="titulo">Sombra do animal - Pré Escola 1</div>
+    <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png" style="width: 70px; height: auto; margin-top: 2px;"></a>
+</header>
+
+<div class="contagem-container">
+    <img id="imagem" src="" alt="De quem é essa sombra?" />
+    
+    
+    <!-- Caixa de texto para resposta -->
+    <textarea id="respostaUsuario" rows="4" cols="50" placeholder="Digite aqui sua resposta..."></textarea>
+
+    <button id="enviar" onclick="verificarResposta()">Enviar Resposta</button>
+    <div id="resultado" class="resultado"></div>
+    
+    <button id="proxima" class="botao" style="display:none;" onclick="proximaPergunta()">Próxima</button>
+
+</div>
+
+<!-- Modal -->
+<div id="modal" class="modal">
+    <div class="modal-conteudo">
+        <span class="fechar" id="fecharModal">&times;</span>
+        <h2>Bem-vindo!</h2>
+        <p>Você verá uma sombra e deve responder de qual animal é essa sombra. Boa sorte!</p>
+    </div>
+</div>
+
+<!-- Alerta final -->
+<div id="alertFinal">
+    <h2>Fim do Jogo!</h2>
+    <button onclick="document.getElementById('alertFinal').style.display='none'">Fechar</button>
+</div>
+
+
+<footer>
+    <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+ </footer>
+
+
+<script src="sombra.js"></script>
+</body>
+</html>
+

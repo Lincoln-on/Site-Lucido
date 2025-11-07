@@ -1,0 +1,285 @@
+@font-face {
+    font-family: supermoods;
+    src: url(fonts/Super\ Moods.ttf);
+}
+
+@font-face {
+    font-family: BRfirma;
+    src: url(fonts/BRFirma-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: BRfirma;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(22, 132, 221);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+    position: relative; /* Necessário para centralizar o título */
+}
+
+.logo {
+    margin-left: 20px; /* Aproxima a logo da borda esquerda */
+}
+
+.logo img {
+    width: 300px; /* Ajuste o tamanho da logo se necessário */
+    height: auto;
+}
+
+.titulo {
+    position: absolute; /* Centraliza o título no meio do header */
+    left: 50%;
+    transform: translateX(-50%); /* Mantém o título perfeitamente centralizado */
+    font-size: 43px;
+    color: #ffd800;
+}
+
+
+a img{
+
+    width: 70px;
+    height: auto; 
+    margin-top: 2px;
+}
+
+
+
+
+footer {
+    width: 100%;
+    background-color: rgb(22, 132, 221);
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+}
+
+
+
+.contagem-container {
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.85); /* Se preferir manter a transparência */
+    border-radius: 15px;
+    width: 85%;
+    max-width: 700px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.opcoes {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.opcao {
+    margin: 0 10px;
+    padding: 10px 15px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border: none;
+    background-color: white;
+    border: 3px solid #1A9FC1;
+    border-radius: 10px;
+    color: white;
+    border-radius: 5px;
+}
+
+.opcao:hover {
+    background-color: #1A9FC1;
+}
+
+.resultado {
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.resultado.certo {
+    color: green;
+}
+
+.resultado.errado {
+    color: red;
+}
+
+
+#proxima {
+    background-color: rgb(22, 132, 221);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 30px; /* Aumentando o tamanho */
+    font-size: 1.2rem; /* Aumentando o tamanho da fonte */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+#proxima:hover {
+    background-color: #1a6bbd; /* Escurece um pouco ao passar o mouse */
+    transform: scale(1.05); /* Leve aumento ao passar o mouse */
+}
+
+
+.modal {
+    display: none; /* Oculta o modal por padrão */
+    position: fixed; /* Fica fixo na tela */
+    z-index: 1000; /* Fica acima de outros conteúdos */
+    left: 0;
+    top: 0;
+    width: 100%; /* Largura total */
+    height: 100%; /* Altura total */
+    overflow: auto; /* Habilita rolagem se necessário */
+    background-color: rgba(0, 0, 0, 0.5); /* Fundo semitransparente */
+}
+
+
+.modal img {
+    max-width: 80%; /* Faz a imagem ser responsiva */
+    height: auto; /* Mantém a proporção */
+    margin-top: 5px;
+}
+.modal-conteudo {
+    background-color: #fff;
+    margin: 15% auto; /* Margens automáticas para centralizar */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Largura do modal */
+    max-width: 500px; /* Largura máxima do modal */
+    border-radius: 10px;
+    text-align: center;
+}
+
+.fechar {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.fechar:hover, .fechar:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+#alertFinal {
+    display: none; /* Inicialmente oculto */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(22, 132, 221);
+    border: 1px solid #888;
+    padding: 20px;
+    z-index: 10;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px; /* Arredondar bordas, se desejar */
+}
+#alertFinal h2 {
+    color: white; /* Cor do texto */
+}
+#alertFinal button {
+    margin-top: 10px;
+}
+
+.imagem-principal {
+    width: 220px; /* Ajuste o tamanho conforme necessário */
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.opcoes img {
+    width: 130px; /* Tamanho das opções */
+    height: auto;
+    margin: 0 15px; /* Espaçamento entre as opções */
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.opcoes img:hover {
+    transform: scale(1.1); /* Efeito de zoom ao passar o mouse */
+}
+
+
+.titulocontainer{
+
+font-size: 28px;
+margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 50px;
+    }
+
+    .logo {
+        display: none; /* Oculta a logo */
+    }
+
+    .titulo {
+        font-size: 25px; /* Ajusta o tamanho da fonte do título */
+        color: #ffd800; /* Cor do título */
+        margin: 0; /* Remove margens */
+        text-align: left; /* Alinha o texto à esquerda */
+    }
+
+    a img {
+        width: 50px; /* Ajusta o tamanho do botão home */
+        position: absolute;
+        top: 15px;
+        right: 10px;
+    }
+
+    .contagem-container {
+        padding: 10px; /* Ajusta o padding do contêiner */
+    }
+
+    .imagem-principal {
+        width: 80%; /* Ajusta o tamanho da imagem principal */
+        max-width: 300px; /* Limita o tamanho máximo da imagem */
+    }
+
+    .opcoes {
+        flex-direction: column; /* Muda a direção para coluna */
+        align-items: center; /* Centraliza as opções */
+    }
+
+    .opcao {
+        width: 80px; /* Ajusta o tamanho das imagens de opções para mobile */
+        margin: 10px 0; /* Espaçamento entre as opções */
+    }
+
+    .resultado {
+        font-size: 16px; /* Diminui o tamanho do texto do resultado */
+    }
+
+    footer {
+        font-size: 0.9rem; /* Diminui o texto do rodapé */
+    }
+}
+
+

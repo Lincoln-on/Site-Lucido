@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Jogo contagem</title>
+    <link rel="stylesheet" href="contagem.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+
+
+
+</head>
+<body>
+
+    <!-- Modal -->
+<div id="modal" class="modal">
+    <div class="modal-conteudo">
+        <span class="fechar" id="fecharModal">&times;</span>
+        <h2>Bem-vindo ao Jogo de Contagem!</h2>
+        <p>Conte quantos (as) <span id="variavel-modal">itens</span> estão na imagem abaixo.</p>
+        <p>Escolha a opção correta entre as três que aparecem e clique em "Próxima" para avançar.</p>
+        <p>Recomendavél que seja jogado na presença de um adulto.</p>
+    </div>
+</div>
+
+    <header>
+        <div class="logo">
+            <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+        </div>
+        <div class="titulo"><strong>Jogo da Contagem - Pré Escola 1</strong></div>
+        <nav>
+
+                <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png"></a>
+        
+    </header>
+
+
+<div class="contagem-container">
+    <h1 id="pergunta">Quantos (as) <span id="variavel"></span> tem na imagem?</h1>
+    <img id="imagem" src="" alt="Imagem de contagem" />
+    <div class="opcoes">
+        <button class="opcao" data-resposta="0">0</button>
+        <button class="opcao" data-resposta="1">1</button>
+        <button class="opcao" data-resposta="2">2</button>
+    </div>
+    <div id="resultado" class="resultado"></div>
+    <button id="proxima" style="display: none;">Próxima imagem</button>
+</div>
+
+
+
+
+
+
+
+<footer>
+    <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+ </footer>
+
+
+    <!-- HTML do alert final -->
+<div id="alertFinal">
+    <h2>Você completou todas as imagens!</h2>
+
+</div>
+
+
+
+
+
+    <script src="contagem.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,219 @@
+@font-face {
+    font-family: supermoods;
+    src: url(fonts/Super\ Moods.ttf);
+}
+
+@font-face {
+    font-family: BRfirma;
+    src: url(fonts/BRFirma-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: BRfirma;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+    background-image: url(imagensCIENCIA/folhas2.jpg);
+}
+
+header {
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(22, 132, 221);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+    position: relative;
+}
+
+.logo {
+    margin-left: 20px;
+}
+
+.logo img {
+    width: 300px;
+    height: auto;
+}
+
+.titulo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 39px;
+    color: #ffd800;
+}
+
+.escalas-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px; /* Reduzido para evitar que os animais vazeem */
+    padding: 22px;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.escalas-item {
+    padding: 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.escalas-item:hover {
+    transform: scale(1.15);
+}
+
+.escalas-item img {
+    width: 100%; /* Ajusta a largura para não vazar */
+    max-width: 150px; /* Limita a largura máxima das imagens dos animais */
+    height: auto;
+}
+
+.som-player {
+    display: block;
+    margin: 10px auto 0 auto;
+    width: 70%; /* Ajustado para maior visibilidade */
+    height: auto;
+}
+
+/* Estilo para o ícone do player */
+.escalas-item img:nth-child(2) {
+    width: 80%; /* Ajusta o tamanho do ícone do player */
+    height: auto;
+    display: block;
+    margin: 10px auto; 
+}
+
+/* Ajuste da seção com fundo de folhas */
+.background-folhas {
+    background-color: white;
+    background-repeat: no-repeat;
+    background-size: 1000px; /* Redimensiona o fundo para caber ao redor dos itens */
+    background-position: center; /* Centraliza o fundo */
+    padding: 20px;
+    border-radius: 15px; /* Adiciona bordas arredondadas para um efeito de caixa */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Adiciona uma leve sombra para destacar a caixa */
+    max-width: 1000px; /* Limita a largura máxima da seção */
+    margin: 20px auto; /* Centraliza a caixa no corpo da página */
+}
+
+.modal {
+    display: none; /* Oculto por padrão */
+    position: fixed; /* Fixa na tela */
+    z-index: 1000; /* Fica acima do conteúdo */
+    left: 0;
+    top: 0;
+    width: 100%; /* Largura total da tela */
+    height: 100%; /* Altura total da tela */
+    overflow: auto; /* Permite rolagem se necessário */
+    background-color: rgba(0, 0, 0, 0.5); /* Fundo semi-transparente */
+}
+
+.modal button{
+
+    border-radius: 10px;
+    background-color: rgb(22, 132, 221); 
+    color: white;
+    width: 120px;
+    height: 30px;
+    font-size: 16px;
+    font-weight: bold;
+
+
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 15% auto; /* Centraliza verticalmente */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Largura do modal */
+    max-width: 400px; /* Limita a largura máxima do modal */
+    text-align: center; /* Centraliza o texto */
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+footer {
+    width: 100%;
+    background-color: rgb(22, 132, 221);
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        padding: 50px;
+    }
+
+    .logo {
+        display: none; /* Oculta a logo */
+    }
+
+    .titulo {
+        font-size: 24px; /* Ajusta o tamanho da fonte do título */
+        color: #ffd800; /* Cor do título */
+        margin: 0; /* Remove margens */
+        text-align: left; /* Alinha o texto à esquerda */
+    }
+
+    a img {
+        width: 50px; /* Ajusta o tamanho do botão home */
+        position: absolute;
+        right: 10px;
+        top: 10px;
+    }
+
+    .escalas-container {
+        display: grid; /* Usando grid para layout */
+        grid-template-columns: repeat(2, 1fr); /* 2 botões por linha */
+        gap: 10px; /* Espaçamento entre os botões */
+        padding: 15px; /* Adiciona padding ao container */
+    }
+
+    .escalas-item img {
+        width: 100%; /* Ajusta as imagens para serem menores */
+    }
+
+    .som-player {
+        width: 25px; /* Ajusta o tamanho do player de som */
+    }
+
+    footer {
+        font-size: 0.9rem; /* Diminui o texto do rodapé */
+    }
+}
+
+
+
+
+

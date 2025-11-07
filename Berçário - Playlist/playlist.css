@@ -1,0 +1,255 @@
+@font-face {
+    font-family: supermoods;
+    src: url(fonts/Super\ Moods.ttf);
+}
+
+@font-face {
+    font-family: BRfirma;
+    src: url(fonts/BRFirma-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: BRfirma;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(22, 132, 221);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+    position: relative; /* Necessário para centralizar o título */
+}
+
+.logo {
+    margin-left: 20px; /* Aproxima a logo da borda esquerda */
+}
+
+.logo img {
+    width: 300px; /* Ajuste o tamanho da logo se necessário */
+    height: auto;
+}
+
+.titulo {
+    position: absolute; /* Centraliza o título no meio do header */
+    left: 50%;
+    transform: translateX(-50%); /* Mantém o título perfeitamente centralizado */
+    font-size: 50px;
+    color: #ffd800;
+}
+
+
+
+
+/* Playlist Container */
+.playlist-container {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 15px;
+    width: 85%;
+    max-width: 700px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin: 30px 0;
+    position: relative;
+    font-family: supermoods;
+}
+
+.playlist-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('/imagens/gpt\ fundo\ infantil.webp');
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;
+    border-radius: 15px;
+    z-index: 0;
+}
+
+.playlist {
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.track {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    background-color: #f9f9f9;
+    margin: 10px 0;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.track-info {
+    display: flex;
+    align-items: center;
+    flex-grow: 1; /* Adiciona essa linha */
+}
+
+.track-number {
+    font-size: 1.5rem;
+    margin-right: 10px;
+    color: #555;
+}
+
+.track-name {
+    font-size: 1.2rem;
+    color: #333;
+    margin-left: 10px; /* Adiciona um espaço à esquerda para separar do número */
+}
+
+
+.track-player {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.track-stop {
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-left: 30px; /* Adiciona espaço entre os botões */
+}
+
+.track-player img, .track-stop img {
+    width: 30px; /* Ajuste o tamanho da imagem conforme necessário */
+    height: 30px; /* Ajuste o tamanho da imagem conforme necessário */
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    background-color: rgb(22, 132, 221);
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+}
+
+
+.logotipoID {
+    position: absolute;
+    top: 700px;
+    right: 1px;
+}
+
+.logotipoID img {
+    height: 120px;
+    width: auto;
+}
+
+
+
+.logotipoSE {
+    position: absolute;
+    top: 200px;
+    left: 1px;
+}
+
+.logotipoSE img {
+    height: 120px;
+    width: auto;
+}
+
+
+/* Responsividade para dispositivos móveis */
+@media (max-width: 768px) {
+    /* Header */
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 40px;
+        position: relative;
+    }
+
+    .logo {
+        display: none; /* Oculta a logo na versão mobile */
+    }
+
+    .titulo {
+        font-size: 30px; /* Reduz o tamanho da fonte do título */
+        position: static;
+        transform: none; /* Remove a centralização absoluta */
+        margin-top: 10px;
+    }
+
+    /* Posiciona o botão Home ao lado direito do título */
+    .titulo + a {
+        position: absolute;
+        right: 5px;
+        top: 50%;
+        transform: translateY(-50%);
+    }
+
+    /* Playlist Container */
+    .playlist-container {
+        width: 90%; /* Reduz um pouco o tamanho da playlist container */
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.5rem; /* Reduz o tamanho da fonte do título de músicas */
+    }
+
+    .track {
+        padding: 8px;
+        margin: 8px 0;
+    }
+
+    .track-number {
+        font-size: 1.2rem; /* Diminui o número da faixa */
+    }
+
+    .track-name {
+        font-size: 1rem; /* Diminui o nome da faixa */
+    }
+
+    .track-player img, .track-stop img {
+        width: 25px; /* Reduz o tamanho dos ícones */
+        height: 25px;
+    }
+
+    /* Footer */
+    footer {
+        font-size: 0.9rem; /* Diminui o texto do rodapé */
+    }
+
+    /* Ajuste das logos adicionais */
+    .logotipoID img, .logotipoSE img {
+        height: 80px; /* Reduz o tamanho das logos adicionais */
+    }
+
+}
+
+
+

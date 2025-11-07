@@ -1,0 +1,289 @@
+@font-face {
+    font-family: supermoods;
+    src: url(fonts/Super\ Moods.ttf);
+}
+
+@font-face {
+    font-family: BRfirma;
+    src: url(fonts/BRFirma-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: BRfirma;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(22, 132, 221);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+    position: relative; /* Necessário para centralizar o título */
+}
+
+.logo {
+    margin-left: 20px; /* Aproxima a logo da borda esquerda */
+}
+
+.logo img {
+    width: 300px; /* Ajuste o tamanho da logo se necessário */
+    height: auto;
+}
+
+.titulo {
+    position: absolute; /* Centraliza o título no meio do header */
+    left: 50%;
+    transform: translateX(-50%); /* Mantém o título perfeitamente centralizado */
+    font-size: 42px;
+    color: #ffd800;
+}
+
+
+a img{
+    width: 70px;
+    height: auto; 
+    margin-top: 2px;
+}
+
+footer {
+    width: 100%;
+    background-color: rgb(22, 132, 221);
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+}
+
+.contagem-container {
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.85); /* Se preferir manter a transparência */
+    border-radius: 15px;
+    width: 85%;
+    max-width: 700px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+#imagem {
+    width: 280px; /* Tamanho fixo */
+    height: auto; /* Mantém a proporção */
+    border-radius: 10px; /* Bordas arredondadas, se desejado */
+}
+
+.resultado {
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.resultado.certo {
+    color: green;
+}
+
+.resultado.errado {
+    color: red;
+}
+
+#respostaUsuario {
+    width: 100%; /* Ocupa toda a largura disponível */
+    padding: 10px; /* Adiciona algum espaço interno */
+    border: 2px solid #22B2E3; /* Borda com a cor do tema */
+    border-radius: 10px; /* Bordas arredondadas */
+    font-size: 1.2rem; /* Aumenta o tamanho da fonte */
+    margin-bottom: 10px; /* Espaço abaixo da caixa de texto */
+    transition: border-color 0.3s; /* Transição suave para a mudança de cor */
+}
+
+/* Efeito de foco na caixa de texto */
+#respostaUsuario:focus {
+    border-color: #1A9FC1; /* Altera a cor da borda ao focar */
+}
+
+/* Estilização do botão de enviar resposta */
+#enviar {
+    background-color: rgb(22, 132, 221);
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px; /* Tamanho do botão */
+    font-size: 1.2rem; /* Tamanho da fonte */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s, transform 0.2s; /* Efeito de transição */
+}
+
+/* Efeito ao passar o mouse sobre o botão */
+#enviar:hover {
+    background-color: #1A9FC1; /* Cor ao passar o mouse */
+    transform: scale(1.05); /* Leve aumento ao passar o mouse */
+}
+
+/* Modal */
+.modal {
+    display: none; /* Escondido por padrão */
+    position: fixed; /* Fica fixo na tela */
+    z-index: 1; /* Fica acima de outros elementos */
+    left: 0;
+    top: 0;
+    width: 100%; /* Largura total */
+    height: 100%; /* Altura total */
+    overflow: auto; /* Permite rolagem se necessário */
+    background-color: rgb(0, 0, 0); /* Fundo escuro */
+    background-color: rgba(0, 0, 0, 0.4); /* Fundo escuro com opacidade */
+}
+
+/* Conteúdo do modal */
+.modal-conteudo {
+    background-color: #fefefe;
+    margin: 15% auto; /* Espaçamento superior e centralizado */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Largura do modal */
+    max-width: 600px; /* Largura máxima do modal */
+    text-align: center;
+}
+
+.fechar {
+    color: #aaa;
+    float: right; /* Coloca o botão de fechar à direita */
+    font-size: 28px; /* Tamanho do botão de fechar */
+    font-weight: bold; /* Destaca o botão de fechar */
+}
+
+.fechar:hover,
+.fechar:focus {
+    color: black; /* Muda a cor ao passar o mouse */
+    text-decoration: none; /* Remove o sublinhado */
+    cursor: pointer; /* Cursor em forma de mão */
+}
+
+/* Estilos para o alerta final */
+#alertFinal {
+    display: none; /* Inicialmente oculto */
+    position: fixed; /* Fica fixo na tela */
+    z-index: 10; /* Acima de outros elementos */
+    left: 0;
+    top: 0;
+    width: 100%; /* Largura total */
+    height: 100%; /* Altura total */
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo escuro com opacidade */
+    color: white;
+    text-align: center;
+    padding-top: 15%;
+}
+
+#alertFinal h2 {
+    font-size: 32px; /* Tamanho da fonte do título */
+}
+
+#alertFinal button {
+    padding: 10px 20px; /* Espaçamento do botão */
+    background-color: #22B2E3; /* Cor de fundo do botão */
+    color: white; /* Cor do texto */
+    border: none; /* Remove a borda */
+    border-radius: 10px; /* Bordas arredondadas */
+    cursor: pointer; /* Cursor em forma de mão */
+    font-size: 18px; /* Tamanho da fonte do botão */
+}
+
+
+.certo {
+    color: green; /* Cor verde para respostas corretas */
+}
+
+.errado {
+    color: red; /* Cor vermelha para respostas erradas */
+}
+
+
+.botao {
+    background-color: #22B2E3; /* Cor de fundo verde */
+    color: white; /* Cor do texto branco */
+    border: none; /* Sem borda */
+    padding: 10px 20px; /* Espaçamento interno */
+    text-align: center; /* Centraliza o texto */
+    text-decoration: none; /* Sem sublinhado */
+    display: inline-block; /* Para que o botão se comporte como um bloco */
+    font-size: 16px; /* Tamanho da fonte */
+    margin: 4px 2px; /* Margem ao redor do botão */
+    cursor: pointer; /* Cursor de mão ao passar o mouse */
+    border-radius: 10px; /* Bordas arredondadas */
+}
+
+.botao:hover {
+    background-color: #45a049; /* Cor ao passar o mouse */
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 50px;
+    }
+
+    .logo {
+        display: none; /* Oculta a logo */
+    }
+
+    .titulo {
+        font-size: 22px; /* Ajusta o tamanho da fonte do título */
+        color: #ffd800; /* Cor do título */
+        margin: 0; /* Remove margens */
+        text-align: left; /* Alinha o texto à esquerda */
+    }
+
+    a img {
+        width: 50px; /* Ajusta o tamanho do botão home */
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+
+    .contagem-container {
+        padding: 10px; /* Ajusta o padding do contêiner */
+    }
+
+    h1 {
+        font-size: 18px; /* Ajusta o tamanho do texto da pergunta */
+    }
+
+    #imagem {
+        width: 80%; /* Ajusta o tamanho da imagem */
+        max-width: 300px; /* Limita o tamanho máximo da imagem */
+    }
+
+    .opcoes {
+        flex-direction: column; /* Muda a direção para coluna */
+        align-items: center; /* Centraliza as opções */
+    }
+
+    .opcao {
+        width: 80%; /* Ajusta o tamanho dos botões para mobile */
+        margin: 10px 0; /* Espaçamento entre os botões */
+    }
+
+    .resultado {
+        font-size: 16px; /* Diminui o tamanho do texto do resultado */
+    }
+
+    footer {
+        font-size: 0.9rem; /* Diminui o texto do rodapé */
+    }
+}
+
+
+

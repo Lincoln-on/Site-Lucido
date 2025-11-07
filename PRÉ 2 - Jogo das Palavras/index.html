@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo de Palavras</title>
+    <link rel="stylesheet" href="forca.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+    </div>
+    <div class="titulo">Complete a palavra - Pré Escola 2</div>
+  
+            <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png" style="width: 70px; height: auto; margin-top: 2px;"></a>
+  
+</header>
+
+<main>
+    <div class="jogo">
+        <img id="imagem" src="imagensF/gato.png" alt="Imagem" style="width: 200px;">
+        <div class="palavra" id="palavra">G_TO</div>
+        <div class="botoes-letras">
+            <button class="letra" onclick="verificarLetra('A')">A</button>
+            <button class="letra" onclick="verificarLetra('E')">E</button>
+            <button class="letra" onclick="verificarLetra('I')">I</button>
+            <button class="letra" onclick="verificarLetra('O')">O</button>
+            <button class="letra" onclick="verificarLetra('U')">U</button>
+        </div>
+        <div id="resultado"></div>
+    </div>
+</main>
+
+
+<footer>
+    <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+ </footer>
+
+
+<div id="customAlert" class="custom-alert">
+    <div class="alert-content">
+        <p>Você concluiu todas as palavras!</p>
+    </div>
+</div>
+
+
+<script src="forca.js"></script>
+</body>
+</html>
+

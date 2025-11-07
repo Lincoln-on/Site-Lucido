@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site  Qual a forma geométrica?</title>
+    <link rel="stylesheet" href="formas.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+
+
+
+</head>
+<body>
+
+    <!-- Modal -->
+<div id="modal" class="modal">
+    <div class="modal-conteudo">
+        <span class="fechar" id="fecharModal">&times;</span>
+        <h2>Bem-vindo ao mundo das formas!</h2>
+        <p>As formas são amigas e perderam seus objetos!</p>
+        <br/>
+        <p>Ajude o Sr. Círculo, Sr. Triângulo e Sr. Quadrado acharem seus objetos parecidos!</p>
+        <img id="imagem-modal" src="imagensFG/formas_geo-removebg-preview.png" alt="Imagem de exemplo" />
+   
+    </div>
+</div>
+
+    <header>
+        <div class="logo">
+            <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+        </div>
+        <div class="titulo"><strong>Jogo das Formas - Pré Escola 1</strong></div>
+        <nav>
+
+                <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png"></a>
+        
+    </header>
+
+    <div class="contagem-container">
+        <div class="titulocontainer">Qual a forma desse objeto?</div>
+        <!-- Imagem principal que o jogador deve associar -->
+        <img id="imagem-forma" src="" alt="Forma Geométrica" class="imagem-principal">
+        
+        <!-- Opções com imagens de formas geométricas -->
+        <div class="opcoes">
+            <img src="imagensFG/circulo.png" alt="Círculo" class="opcao" data-resposta="Círculo">
+            <img src="imagensFG/quadrado.png" alt="Quadrado" class="opcao" data-resposta="Quadrado">
+            <img src="imagensFG/triangulo.png" alt="Triângulo" class="opcao" data-resposta="Triângulo">
+        </div>
+        
+        <div id="resultado" class="resultado"></div>
+    </div>
+    
+    
+
+
+  
+    <footer>
+        <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+     </footer>
+ 
+
+    <!-- HTML do alert final -->
+<div id="alertFinal">
+    <h2>Você completou todas as imagens!</h2>
+
+</div>
+
+    <script src="formas.js"></script>
+
+</body>
+</html>

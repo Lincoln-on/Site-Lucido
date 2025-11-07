@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Descubra as Cores!</title>
+    <link rel="stylesheet" href="cor.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+        </div>
+        <div class="titulo">Descubra as cores - Maternal 1</div>
+       
+                <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png" style="width: 70px; height: auto; margin-top: 2px;"></a>
+       
+    </header>
+
+    <div class="escalas-container">
+        <div class="escalas-item">
+            <img src="ImagensB/cor_amarela-removebg-preview.png" onclick="showColorDetails('Amarela', 'sounds/Leila-Amarelo.wav', 'O sol é amarelo', 'sounds/Leila-O_sol___amarelo.wav', 'imagens/joaninha_amarela.jpg', 'ImagensBERC/cor_amarela-removebg-preview.png')" alt="Amarelo">
+        </div>
+
+        <div class="escalas-item">
+            <img src="ImagensB/cor_azul-removebg-preview.png" onclick="showColorDetails('Azul', 'sounds/Leila-azul.wav', ' A baleia é azul', 'sounds/Leticia-a_baleia___azul.wav', 'Berçário-1/ImagensBERC/cor_azul-removebg-preview.png', 'ImagensBERC/cor_azul-removebg-preview.png')" alt="Azul">
+        </div>
+
+        <div class="escalas-item">
+            <img src="ImagensB/cor_verde-removebg-preview.png" onclick="showColorDetails('Verde', 'sounds/Leticia-verde.wav', 'Uma folha é verde', 'sounds/Leticia-uma_folha___verde.wav', 'imagens/joaninha_verde.jpg', 'ImagensBERC/cor_verde-removebg-preview.png')" alt="Verde">
+        </div>
+
+        <div class="escalas-item">
+            <img src="ImagensB/cor_roxo-removebg-preview.png" onclick="showColorDetails('Roxo', 'sounds/Leticia-roxo.wav', 'As uvas são roxas', 'sounds/Leticia-uvas_s_o_roxas.wav', 'imagens/joaninha_roxa.jpg', 'ImagensBERC/cor_roxo-removebg-preview.png')" alt="Roxo">
+        </div>
+
+        <div class="escalas-item">
+            <img src="ImagensB/cor_vermelha-removebg-preview.png" onclick="showColorDetails('Vermelha', 'sounds/Leticia-Vermelho.wav', 'Joaninhas são vermelhas', 'sounds/Leticia-Joaninhas_s_o_vermel.wav', 'imagens/joaninha_vermelha.jpg', 'ImagensBERC/cor_vermelha-removebg-preview.png')" alt="Vermelho">
+        </div>
+
+        <div class="escalas-item">
+            <img src="ImagensB/cor_laranja-removebg-preview.png" onclick="showColorDetails('Laranja', 'sounds/Leticia-laranja.wav', 'As laranjas são laranjas', 'sounds/Leticia-laranjas_s_o_laranja.wav', 'imagens/joaninha_laranja.jpg', 'ImagensBERC/cor_laranja-removebg-preview.png')" alt="Laranja">
+        </div>
+
+        <div class="escalas-item">
+            <img src="ImagensB/cor_rosa-removebg-preview.png" onclick="showColorDetails('Rosa', 'sounds/Leticia-rosa_.wav', 'Essa flor é rosa', 'sounds/Leticia-essa_flor___rosa.wav', 'imagens/joaninha_rosa.jpg', 'ImagensBERC/cor_rosa-removebg-preview.png')" alt="Rosa">
+        </div>
+
+        <div class="escalas-item">
+            <img src="ImagensB/cor_marrom-removebg-preview.png" onclick="showColorDetails('Marrom', 'sounds/Leticia-marrom.wav', 'O urso é marrom', 'sounds/Leticia-o_urso___marrom.wav', 'imagens/joaninha_marrom.jpg', 'ImagensBERC/cor_marrom-removebg-preview.png')" alt="Marrom">
+        </div>
+    </div>
+
+    <!-- Modal para mostrar o detalhe da cor -->
+    <div id="colorModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img id="colorImage" src="" alt="Cor ampliada" style="width: 50%;">
+            <h2 id="colorName"></h2>
+            <img src="imagens/som.png" alt="Tocar áudio" onclick="playAudio()" style="width: 50px; cursor: pointer;">
+            <audio id="colorAudio"></audio>
+            
+            <div class="right-arrow">
+                <img src="imagens/seta.jfif" onclick="showRelatedInfo()" style="width: 100px; cursor: pointer;"></img>
+            </div>
+            
+            <div id="relatedInfo" style="display: none;">
+                <img id="relatedImage" src="" alt="Imagem relacionada" style="width: 50%;">
+                <h3 id="relatedText"></h3>
+                <img src="imagens/som.png" alt="Tocar áudio" onclick="playRelatedAudio()" style="width: 50px; cursor: pointer;">
+                <audio id="relatedAudio"></audio>
+            </div>
+        </div>
+    </div>
+
+   
+    <footer>
+        <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+     </footer>
+
+    <script src="cor.js"></script>
+</body>
+</html>
+
+
+

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playlist Infantil</title>
+    <link rel="stylesheet" href="playlist.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+</head>
+<body>
+    
+    <header>
+
+
+        <div class="logo">
+            <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+        </div>
+        
+
+        <div class="titulo">Playlist Infantil - Berçário</div>
+       
+                <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png" style="width: 70px; height: auto; margin-top: 2px;"></a>
+        
+    </header>
+
+    <div class="playlist-container" id="playlist">
+        <h1>Músicas</h1>
+        <div class="playlist">
+            <div class="track">
+                <div class="track-info">
+                    <span class="track-number">1.</span>
+                    <span class="track-name">Brincadeira na Floresta</span>
+                </div>
+                <button class="track-player" data-audio="audio1">
+                    <img src="imagens/som.png" alt="Play" class="play-button">
+                </button>
+                <button class="track-stop" data-audio="audio1">
+                    <img src="imagens/cancel.webp" alt="Stop" class="stop-button">
+                </button>
+            </div>
+            <div class="track">
+                <div class="track-info">
+                    <span class="track-number">2.</span>
+                    <span class="track-name">Brilha Brilha Estrelinha</span>
+                </div>
+                <button class="track-player" data-audio="audio2">
+                    <img src="imagens/som.png" alt="Play" class="play-button">
+                </button>
+                <button class="track-stop" data-audio="audio2">
+                    <img src="imagens/cancel.webp" alt="Stop" class="stop-button">
+                </button>
+            </div>
+            <div class="track">
+                <div class="track-info">
+                    <span class="track-number">3.</span>
+                    <span class="track-name">Fazendeiro McDonald</span>
+                </div>
+                <button class="track-player" data-audio="audio3">
+                    <img src="imagens/som.png" alt="Play" class="play-button">
+                </button>
+                <button class="track-stop" data-audio="audio3">
+                    <img src="imagens/cancel.webp" alt="Stop" class="stop-button">
+                </button>
+            </div>
+            <div class="track">
+                <div class="track-info">
+                    <span class="track-number">4.</span>
+                    <span class="track-name">Nana Neném</span>
+                </div>
+                <button class="track-player" data-audio="audio4">
+                    <img src="imagens/som.png" alt="Play" class="play-button">
+                </button>
+                <button class="track-stop" data-audio="audio4">
+                    <img src="imagens/cancel.webp" alt="Stop" class="stop-button">
+                </button>
+            </div>
+            <div class="track">
+                <div class="track-info">
+                    <span class="track-number">5.</span>
+                    <span class="track-name">O Meu Barquinho</span>
+                </div>
+                <button class="track-player" data-audio="audio5">
+                    <img src="imagens/som.png" alt="Play" class="play-button">
+                </button>
+                <button class="track-stop" data-audio="audio5">
+                    <img src="imagens/cancel.webp" alt="Stop" class="stop-button">
+                </button>
+            </div>
+            <div class="track">
+                <div class="track-info">
+                    <span class="track-number">6.</span>
+                    <span class="track-name">A Dona Aranha</span>
+                </div>
+                <button class="track-player" data-audio="audio6">
+                    <img src="imagens/som.png" alt="Play" class="play-button">
+                </button>
+                <button class="track-stop" data-audio="audio6">
+                    <img src="imagens/cancel.webp" alt="Stop" class="stop-button">
+                </button>
+            </div>
+        </div>
+
+       
+        <audio id="audio1" src="songs/Brincadeira na Floresta.mp3"></audio>
+        <audio id="audio2" src="songs/Brilha Brilha.mp3"></audio>
+        <audio id="audio3" src="songs/velho mcdonald.mp3"></audio>
+        <audio id="audio4" src="songs/Nana Neném.mp3"></audio>
+        <audio id="audio5" src="songs/O meu barquinho.mp3"></audio>
+        <audio id="audio6" src="songs/A dona aranha.mp3"></audio>
+    </div>
+
+    <footer>
+        <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+     </footer>
+
+    <script src="playlist.js"></script>
+</body>
+</html>
+
+

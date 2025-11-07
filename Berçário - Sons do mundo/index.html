@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sons do mundo</title>
+    <link rel="stylesheet" href="sons.css">
+    <link rel="icon" href="imagens/LINCOLN_5-removebg-preview.png">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <img src="imagens/LINCOLN_5-removebg-preview.png" alt="Logo do site">
+    </div>
+    <div class="titulo"><p>Aperte e descubra o som - Berçário </p>
+ 
+    </div>
+    <a href="https://siteludicolp2025.netlify.app/"><img src="imagens/botão home.png" style="width: 70px; height: auto; margin-top: 2px;"></a>
+</header>
+
+<!-- Modal Inicial -->
+<div id="modalInicial" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="fecharModal('modalInicial')">&times;</span>
+        <h2>Bem-vindo ao site dos sons do mundo!</h2>
+        <p>Explore e descubra os sons ao clicar nos botões.</p>
+        <p>Atenção com o volume</p>
+    </div>
+</div>
+
+<div class="escalas-container">
+    <div class="escalas-item">
+        <img src="imagens/botaovermelho-removebg-preview.png" alt="Chuva"  onclick="abrirModal('modalSom', 'somChuva', 'Chuva', 'imagensS/chuva.webp')">
+        <audio id="somChuva" src="sounds/Barulho chuva certo.mp3"></audio>
+    </div>
+
+    <div class="escalas-item">
+        <img src="imagens/botaoamarelo-removebg-preview.png" alt="Relógio" onclick="abrirModal('modalSom', 'somTrovao', 'Relógio', 'imagensS/relogio.webp')">
+        <audio id="somTrovao" src="sounds/Barulho Relógio certo.mp3"></audio>
+    </div>
+
+    <div class="escalas-item">
+        <img src="imagens/botaoverde-removebg-preview.png" alt="Vento" onclick="abrirModal('modalSom', 'somVento', 'Vento', 'imagensS/vento.png')">
+        <audio id="somVento" src="sounds/Barulho vento certo.mp3"></audio>
+    </div>
+
+    <div class="escalas-item">
+        <img src="imagens/botão_laranja-removebg-preview.png" alt="Fogueira" onclick="abrirModal('modalSom', 'somFogueira', 'Fogueira', 'imagensS/fogueira.webp')">
+        <audio id="somFogueira" src="sounds/Barulho fogueira certo.mp3"></audio>
+    </div>
+
+    <div class="escalas-item">
+        <img src="imagens/botaoazul-removebg-preview.png" alt="Tambor"  onclick="abrirModal('modalSom', 'somTambor', 'Tambor', 'imagensS/tambor.webp')">
+        <audio id="somTambor" src="sounds/Barulho tambor certo.mp3"></audio>
+    </div>
+
+    <div class="escalas-item">
+        <img src="imagens/botaoroxo-removebg-preview.png" alt="Riacho"  onclick="abrirModal('modalSom', 'somRiacho', 'Riacho', 'imagensS/riacho.png')">
+        <audio id="somRiacho" src="sounds/Barulho riacho certo.mp3"></audio>
+    </div>
+</div>
+
+<!-- Modal para cada som -->
+<div id="modalSom" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="fecharModal('modalSom')">&times;</span>
+        <h2 id="modalTitulo"></h2>
+        <img id="modalImagem" style="width: 300px; height: 300px;"> <!-- Aumentei para 2x maior -->
+        <p>Aprecie o som!</p>
+    </div>
+</div>
+
+
+<footer>
+    <p>Todos os direitos reservados © 2024 Lincoln Nilo Pereira</p> 
+ </footer>
+
+<script src="sons.js"></script>
+</body>
+</html>

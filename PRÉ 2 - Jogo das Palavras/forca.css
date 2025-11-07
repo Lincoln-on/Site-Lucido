@@ -1,0 +1,214 @@
+@font-face {
+    font-family: supermoods;
+    src: url(fonts/Super\ Moods.ttf);
+}
+
+@font-face {
+    font-family: BRfirma;
+    src: url(fonts/BRFirma-Bold.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: BRfirma;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 100vh;
+}
+
+
+header {
+    width: 100%;
+    padding: 20px;
+    background-color: rgb(22, 132, 221);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+    position: relative; /* Necessário para centralizar o título */
+}
+
+.logo {
+    margin-left: 20px; /* Aproxima a logo da borda esquerda */
+}
+
+.logo img {
+    width: 300px; /* Ajuste o tamanho da logo se necessário */
+    height: auto;
+}
+
+.titulo {
+    position: absolute; /* Centraliza o título no meio do header */
+    left: 50%;
+    transform: translateX(-50%); /* Mantém o título perfeitamente centralizado */
+    font-size: 40px;
+    color: #ffd800;
+}
+
+.jogo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.palavra {
+    font-size: 92px; /* 15% maior */
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    letter-spacing: 5px; /* Espaçamento entre as letras */
+}
+
+.botoes-letras {
+    display: flex;
+    gap: 10px; /* Espaçamento entre os botões */
+}
+
+.botoes-letras .letra {
+    background-color: #ffd800; /* Cor de fundo estilizada */
+    color:rgb(22, 132, 221) ;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px; /* Bordas arredondadas */
+    padding: 15px 30px; /* Espaçamento interno */
+    font-size: 24px; /* Tamanho da fonte */
+    cursor: pointer; /* Cursor de ponteiro ao passar o mouse */
+    transition: background-color 0.3s, transform 0.2s; /* Efeitos de transição */
+}
+
+.botoes-letras .letra:hover {
+    background-color: #e0b800; /* Cor ao passar o mouse */
+    transform: scale(1.1); /* Aumenta o tamanho ao passar o mouse */
+}
+
+
+#resultado {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+    
+footer {
+    width: 100%;
+    background-color: rgb(22, 132, 221);
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    color: #ffd800;
+}
+
+
+/* Estilos para o alert customizado */
+.custom-alert {
+    display: none;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(22, 132, 221); /* Cor do header */
+    color: #ffd800; /* Cor do texto */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.alert-content p {
+    margin: 0;
+    font-size: 24px;
+    font-family: BRfirma;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 60px; /* Ajuste no padding */
+    }
+
+    .logo {
+        display: none; /* Oculta a logo */
+    }
+
+    .titulo {
+        font-size: 20px; /* Ajusta o tamanho da fonte do título */
+        color: #ffd800; /* Cor do título */
+        margin: 0; /* Remove margens */
+        text-align: left; /* Alinha o texto à esquerda */
+    }
+
+    a img {
+        width: 50px; /* Ajusta o tamanho do botão home */
+        position: absolute;
+        top: 20px;
+        right: 10px;
+    }
+
+    .jogo {
+        padding: 10px; /* Ajusta o padding do contêiner do jogo */
+        text-align: center; /* Centraliza o conteúdo do jogo */
+    }
+
+    #imagem {
+        width: 80%; /* Ajusta o tamanho da imagem */
+        max-width: 300px; /* Limita o tamanho máximo da imagem */
+        height: auto; /* Mantém a proporção da imagem */
+    }
+
+    .palavra {
+        font-size: 30px; /* Aumenta o tamanho do texto da palavra */
+        margin: 20px 0; /* Adiciona espaço em cima e embaixo da palavra */
+    }
+
+    .botoes-letras {
+        display: flex;
+        flex-wrap: wrap; /* Permite que os botões se ajustem à linha */
+        justify-content: center; /* Centraliza os botões */
+    }
+
+    .letra {
+        font-size: 20px; /* Ajusta o tamanho do texto dos botões */
+        padding: 10px 15px; /* Ajusta o padding dos botões */
+        margin: 5px; /* Adiciona espaço entre os botões */
+    }
+
+    #resultado {
+        font-size: 18px; /* Aumenta o tamanho do texto do resultado */
+        margin-top: 15px; /* Adiciona espaço em cima do resultado */
+    }
+
+    footer {
+        font-size: 0.9rem; /* Diminui o texto do rodapé */
+        text-align: center; /* Centraliza o texto do rodapé */
+        padding: 10px; /* Adiciona padding ao rodapé */
+    }
+
+    .custom-alert {
+        position: fixed; /* Mantém o alerta fixo na tela */
+        top: 50%; /* Centraliza verticalmente */
+        left: 50%; /* Centraliza horizontalmente */
+        transform: translate(-50%, -50%); /* Ajusta para o centro exato */
+        background-color: rgba(0, 0, 0, 0.8); /* Fundo semi-transparente */
+        color: white; /* Cor do texto */
+        padding: 20px; /* Espaçamento interno */
+        border-radius: 8px; /* Bordas arredondadas */
+        display: none; /* Oculta o alerta inicialmente */
+        z-index: 1000; /* Certifica que o alerta está acima de outros elementos */
+    }
+}
